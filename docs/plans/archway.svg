@@ -63,7 +63,7 @@
 <polygon points="400.0,232.0 487.0,232.0 487.0,357.0 400.0,357.0" fill="#DDD7C9"/>
 <polygon points="487.0,232.0 662.0,232.0 662.0,357.0 487.0,357.0" fill="#DDD7C9"/>
 <polygon points="662.0,232.0 750.0,232.0 750.0,357.0 662.0,357.0" fill="#DDD7C9"/>
-<polygon points="875.0,900.0 992.0,900.0 992.0,1135.0 875.0,1135.0" fill="#C3DEDB"/>
+<polygon points="875.0,900.0 992.0,900.0 992.0,1135.0 875.0,1135.0" fill="#7BB5B2"/>
 <circle cx="207.8" cy="112.0" r="5.8500000000000005" fill="#2D2D2A" opacity=".16"/>
 <rect x="215" y="92" width="22" height="40" rx="2.7" fill="#FBFAF6" stroke="#2D2D2A" stroke-opacity=".28" stroke-width="0.9"/>
 <circle cx="272.5" cy="119.2" r="5.8500000000000005" fill="#2D2D2A" opacity=".16"/>
@@ -410,29 +410,26 @@
 <text x="910" y="245" class="bt" font-size="19" fill="#6b6a63">17 private offices · coworking · roof terrace</text>
 <line x1="910" y1="290" x2="1450" y2="290" stroke="#2D2D2A" stroke-opacity=".2"/>
 <text x="910" y="345" class="ys" font-size="30" fill="#2D2D2A">Available now</text>
-<text x="1450" y="345" text-anchor="end" class="bt" font-size="15" fill="#6b6a63">Prices per month · as of 30 Nov 2026</text>
+<text x="1450" y="345" text-anchor="end" class="bt" font-size="15" fill="#6b6a63">Prices per month · as of 1 Dec 2026</text>
 <path d="M928,369 H946 V387 A18,18 0 0 1 928,405 H910 V387 A18,18 0 0 1 928,369 Z" fill="#7BB5B2"/>
 <text x="964" y="395" class="ys" font-size="26" fill="#2D2D2A">Office 1</text>
 <text x="1140" y="395" class="bt" font-size="19" fill="#6b6a63">6 desks · £2,200 + VAT</text>
 <path d="M928,413 H946 V431 A18,18 0 0 1 928,449 H910 V431 A18,18 0 0 1 928,413 Z" fill="#7BB5B2"/>
 <text x="964" y="439" class="ys" font-size="26" fill="#2D2D2A">Office 3</text>
 <text x="1140" y="439" class="bt" font-size="19" fill="#6b6a63">7 desks · £2,400 + VAT</text>
-<text x="910" y="503" class="ys" font-size="24" fill="#2D2D2A">Coming up</text>
-<path d="M928,523 H946 V541 A18,18 0 0 1 928,559 H910 V541 A18,18 0 0 1 928,523 Z" fill="#C3DEDB"/>
-<text x="964" y="549" class="ys" font-size="24" fill="#2D2D2A">Office 17</text>
-<text x="1140" y="549" class="bt" font-size="19" fill="#6b6a63">6 desks · £2,300 + VAT · from 1 Dec</text>
-<line x1="910" y1="623" x2="1450" y2="623" stroke="#2D2D2A" stroke-opacity=".2"/>
-<rect x="910" y="660" width="24" height="24" rx="3" fill="#7BB5B2" stroke="#2D2D2A" stroke-opacity=".25"/>
-<text x="948" y="678" class="bt" font-size="18" fill="#2D2D2A">Available</text>
-<rect x="910" y="692" width="24" height="24" rx="3" fill="#C3DEDB" stroke="#2D2D2A" stroke-opacity=".25"/>
-<text x="948" y="710" class="bt" font-size="18" fill="#2D2D2A">Coming up</text>
-<rect x="910" y="724" width="24" height="24" rx="3" fill="#DDD7C9" stroke="#2D2D2A" stroke-opacity=".25"/>
-<text x="948" y="742" class="bt" font-size="18" fill="#2D2D2A">Let</text>
-<rect x="910" y="756" width="24" height="24" rx="3" fill="#F6F3EC" stroke="#2D2D2A" stroke-opacity=".25"/>
-<text x="948" y="774" class="bt" font-size="18" fill="#2D2D2A">Shared spaces</text>
-<circle cx="1300" cy="832" r="34" fill="none" stroke="#2D2D2A" stroke-opacity=".35"/><path d="M1326.0,832.0 L1274.0,832.0" stroke="#2D2D2A" stroke-width="2.4" fill="none"/><path d="M1286.0,825.0 L1274.0,832.0 L1286.0,839.0" stroke="#2D2D2A" stroke-width="2.4" fill="none" stroke-linejoin="round"/><text x="1250.0" y="840.0" text-anchor="middle" class="ys" font-size="24" fill="#2D2D2A">N</text>
-<text x="910" y="910" class="bt" font-size="13.5" fill="#6b6a63">Layout is indicative. Come and see the space in person.</text>
-<text x="910" y="934" class="bt" font-size="13.5" fill="#6b6a63">Roof terrace on the same floor.</text>
+<path d="M928,457 H946 V475 A18,18 0 0 1 928,493 H910 V475 A18,18 0 0 1 928,457 Z" fill="#7BB5B2"/>
+<text x="964" y="483" class="ys" font-size="26" fill="#2D2D2A">Office 17</text>
+<text x="1140" y="483" class="bt" font-size="19" fill="#6b6a63">6 desks · £2,300 + VAT</text>
+<line x1="910" y1="557" x2="1450" y2="557" stroke="#2D2D2A" stroke-opacity=".2"/>
+<rect x="910" y="594" width="24" height="24" rx="3" fill="#7BB5B2" stroke="#2D2D2A" stroke-opacity=".25"/>
+<text x="948" y="612" class="bt" font-size="18" fill="#2D2D2A">Available</text>
+<rect x="910" y="626" width="24" height="24" rx="3" fill="#DDD7C9" stroke="#2D2D2A" stroke-opacity=".25"/>
+<text x="948" y="644" class="bt" font-size="18" fill="#2D2D2A">Let</text>
+<rect x="910" y="658" width="24" height="24" rx="3" fill="#F6F3EC" stroke="#2D2D2A" stroke-opacity=".25"/>
+<text x="948" y="676" class="bt" font-size="18" fill="#2D2D2A">Shared spaces</text>
+<circle cx="1300" cy="734" r="34" fill="none" stroke="#2D2D2A" stroke-opacity=".35"/><path d="M1326.0,734.0 L1274.0,734.0" stroke="#2D2D2A" stroke-width="2.4" fill="none"/><path d="M1286.0,727.0 L1274.0,734.0 L1286.0,741.0" stroke="#2D2D2A" stroke-width="2.4" fill="none" stroke-linejoin="round"/><text x="1250.0" y="742.0" text-anchor="middle" class="ys" font-size="24" fill="#2D2D2A">N</text>
+<text x="910" y="812" class="bt" font-size="13.5" fill="#6b6a63">Layout is indicative. Come and see the space in person.</text>
+<text x="910" y="836" class="bt" font-size="13.5" fill="#6b6a63">Roof terrace on the same floor.</text>
 <text x="910" y="1080" class="ys" font-size="30" fill="#2D2D2A">Bespoke Spaces</text>
 <text x="910" y="1108" class="bt" font-size="15" fill="#6b6a63">bespokespaces.co · Book a viewing</text>
 </svg>

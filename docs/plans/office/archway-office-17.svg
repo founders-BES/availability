@@ -63,7 +63,7 @@
 <polygon points="400.0,232.0 487.0,232.0 487.0,357.0 400.0,357.0" fill="#DDD7C9"/>
 <polygon points="487.0,232.0 662.0,232.0 662.0,357.0 487.0,357.0" fill="#DDD7C9"/>
 <polygon points="662.0,232.0 750.0,232.0 750.0,357.0 662.0,357.0" fill="#DDD7C9"/>
-<polygon points="875.0,900.0 992.0,900.0 992.0,1135.0 875.0,1135.0" fill="#C3DEDB"/>
+<polygon points="875.0,900.0 992.0,900.0 992.0,1135.0 875.0,1135.0" fill="#7BB5B2"/>
 <circle cx="207.8" cy="112.0" r="5.8500000000000005" fill="#2D2D2A" opacity=".16"/>
 <rect x="215" y="92" width="22" height="40" rx="2.7" fill="#FBFAF6" stroke="#2D2D2A" stroke-opacity=".28" stroke-width="0.9"/>
 <circle cx="272.5" cy="119.2" r="5.8500000000000005" fill="#2D2D2A" opacity=".16"/>
@@ -410,12 +410,12 @@
 <text x="910" y="245" class="bt" font-size="19" fill="#6b6a63">17 private offices · coworking · roof terrace</text>
 <line x1="910" y1="290" x2="1450" y2="290" stroke="#2D2D2A" stroke-opacity=".2"/>
 <text x="910" y="345" class="ys" font-size="30" fill="#2D2D2A">This office</text>
-<path d="M932,377 H954 V399 A22,22 0 0 1 932,421 H910 V399 A22,22 0 0 1 932,377 Z" fill="#C3DEDB"/>
+<path d="M932,377 H954 V399 A22,22 0 0 1 932,421 H910 V399 A22,22 0 0 1 932,377 Z" fill="#7BB5B2"/>
 <text x="972" y="407" class="ys" font-size="34" fill="#2D2D2A">Office 17</text>
 <text x="972" y="447" class="bt" font-size="19" fill="#6b6a63">6 desks · £2,300/month + VAT</text>
-<text x="972" y="479" class="bt" font-size="19" font-weight="600" fill="#2D2D2A">Available from 1 Dec</text>
+<text x="972" y="479" class="bt" font-size="19" font-weight="600" fill="#2D2D2A">Available now</text>
 <line x1="910" y1="529" x2="1450" y2="529" stroke="#2D2D2A" stroke-opacity=".2"/>
-<rect x="910" y="566" width="24" height="24" rx="3" fill="#C3DEDB" stroke="#2D2D2A" stroke-opacity=".25"/>
+<rect x="910" y="566" width="24" height="24" rx="3" fill="#7BB5B2" stroke="#2D2D2A" stroke-opacity=".25"/>
 <text x="948" y="584" class="bt" font-size="18" fill="#2D2D2A">This office</text>
 <rect x="910" y="606" width="24" height="24" rx="3" fill="#DDD7C9" stroke="#2D2D2A" stroke-opacity=".25"/>
 <text x="948" y="624" class="bt" font-size="18" fill="#2D2D2A">Other offices</text>

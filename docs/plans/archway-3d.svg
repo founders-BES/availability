@@ -25,7 +25,7 @@
 <polygon points="145.5,316.0 220.8,359.5 112.6,422.0 37.2,378.5" fill="#E2DCCF"/>
 <polygon points="220.8,359.5 372.4,447.0 264.1,509.5 112.6,422.0" fill="#E2DCCF"/>
 <polygon points="372.4,447.0 448.6,491.0 340.3,553.5 264.1,509.5" fill="#E2DCCF"/>
-<polygon points="-21.7,887.5 79.7,946.0 -123.8,1063.5 -225.2,1005.0" fill="#C3DEDB"/>
+<polygon points="-21.7,887.5 79.7,946.0 -123.8,1063.5 -225.2,1005.0" fill="#7BB5B2"/>
 <polygon points="-58.9,106.0 -10.4,134.0 -124.7,200.0 -173.2,172.0" fill="#D2CDC2"/>
 <polyline points="-66.7,110.5 -18.2,138.5" stroke="#2D2D2A" stroke-opacity="0.3" fill="none"/>
 <polyline points="-74.5,115.0 -26.0,143.0" stroke="#2D2D2A" stroke-opacity="0.3" fill="none"/>
@@ -826,20 +826,18 @@
 <g transform="translate(556.1,56.7) scale(1.391)"><path d="M30,0 H230 V40 A30,30 0 0 1 200,70 H0 V30 A30,30 0 0 1 30,0 Z" fill="#2D2D2A"/><text x="115.0" y="31" text-anchor="middle" class="ys" font-size="25" fill="#EAE6DD">Office 3</text><text x="115.0" y="55" text-anchor="middle" class="bt" font-weight="600" font-size="15" letter-spacing="1" fill="#7BB5B2">AVAILABLE</text></g>
 <polyline points="-112.6,998.0 249.1,1206.8" fill="none" stroke="#2D2D2A" stroke-width="3.06"/>
 <circle cx="-112.6" cy="998.0" r="6.96" fill="#2D2D2A"/>
-<g transform="translate(249.1,1158.1) scale(1.391)"><path d="M30,0 H230 V40 A30,30 0 0 1 200,70 H0 V30 A30,30 0 0 1 30,0 Z" fill="#2D2D2A"/><text x="115.0" y="31" text-anchor="middle" class="ys" font-size="25" fill="#EAE6DD">Office 17</text><text x="115.0" y="55" text-anchor="middle" class="bt" font-weight="600" font-size="15" letter-spacing="1" fill="#7BB5B2">FROM 1 DEC</text></g>
+<g transform="translate(249.1,1158.1) scale(1.391)"><path d="M30,0 H230 V40 A30,30 0 0 1 200,70 H0 V30 A30,30 0 0 1 30,0 Z" fill="#2D2D2A"/><text x="115.0" y="31" text-anchor="middle" class="ys" font-size="25" fill="#EAE6DD">Office 17</text><text x="115.0" y="55" text-anchor="middle" class="bt" font-weight="600" font-size="15" letter-spacing="1" fill="#7BB5B2">AVAILABLE</text></g>
 </g>
 <text x="70" y="105" class="bt" font-size="15" letter-spacing="3" fill="#6b6a63">ARCHWAY · 14 WINDERMERE ROAD, N19 5SG · SECOND FLOOR</text>
 <text x="70" y="180" class="ys" font-size="68" fill="#2D2D2A" letter-spacing="-1.3">Archway</text>
-<text x="70" y="222" class="bt" font-size="19" fill="#6b6a63">17 private offices · 2 available, 1 coming up as of 30 Nov 2026</text>
+<text x="70" y="222" class="bt" font-size="19" fill="#6b6a63">17 private offices · 3 available as of 1 Dec 2026</text>
 <rect x="72" y="272" width="24" height="24" rx="3" fill="#7BB5B2" stroke="#2D2D2A" stroke-opacity=".25"/>
 <text x="110" y="290" class="bt" font-size="18" fill="#2D2D2A">Available</text>
-<rect x="72" y="310" width="24" height="24" rx="3" fill="#C3DEDB" stroke="#2D2D2A" stroke-opacity=".25"/>
-<text x="110" y="328" class="bt" font-size="18" fill="#2D2D2A">Coming up</text>
-<rect x="72" y="348" width="24" height="24" rx="3" fill="#E2DCCF" stroke="#2D2D2A" stroke-opacity=".25"/>
-<text x="110" y="366" class="bt" font-size="18" fill="#2D2D2A">Let</text>
-<rect x="72" y="386" width="24" height="24" rx="3" fill="#F6F3EC" stroke="#2D2D2A" stroke-opacity=".25"/>
-<text x="110" y="404" class="bt" font-size="18" fill="#2D2D2A">Shared spaces</text>
-<circle cx="120" cy="492" r="34" fill="none" stroke="#2D2D2A" stroke-opacity=".35"/><path d="M142.5,505.0 L97.5,479.0" stroke="#2D2D2A" stroke-width="2.4" fill="none"/><path d="M111.4,478.9 L97.5,479.0 L104.4,491.1" stroke="#2D2D2A" stroke-width="2.4" fill="none" stroke-linejoin="round"/><text x="76.7" y="475.0" text-anchor="middle" class="ys" font-size="24" fill="#2D2D2A">N</text>
+<rect x="72" y="310" width="24" height="24" rx="3" fill="#E2DCCF" stroke="#2D2D2A" stroke-opacity=".25"/>
+<text x="110" y="328" class="bt" font-size="18" fill="#2D2D2A">Let</text>
+<rect x="72" y="348" width="24" height="24" rx="3" fill="#F6F3EC" stroke="#2D2D2A" stroke-opacity=".25"/>
+<text x="110" y="366" class="bt" font-size="18" fill="#2D2D2A">Shared spaces</text>
+<circle cx="120" cy="454" r="34" fill="none" stroke="#2D2D2A" stroke-opacity=".35"/><path d="M142.5,467.0 L97.5,441.0" stroke="#2D2D2A" stroke-width="2.4" fill="none"/><path d="M111.4,440.9 L97.5,441.0 L104.4,453.1" stroke="#2D2D2A" stroke-width="2.4" fill="none" stroke-linejoin="round"/><text x="76.7" y="437.0" text-anchor="middle" class="ys" font-size="24" fill="#2D2D2A">N</text>
 <text x="72" y="1080" class="ys" font-size="30" fill="#2D2D2A">Bespoke Spaces</text>
 <text x="72" y="1108" class="bt" font-size="15" fill="#6b6a63">bespokespaces.co · Illustrative, sizes approximate</text>
 </svg>
