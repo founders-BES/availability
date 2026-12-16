@@ -246,10 +246,10 @@
 <text x="1340" y="345" text-anchor="end" class="bt" font-size="15" fill="#6b6a63">Prices per month · as of 16 Dec 2026</text>
 <path d="M738,369 H756 V387 A18,18 0 0 1 738,405 H720 V387 A18,18 0 0 1 738,369 Z" fill="#7BB5B2"/>
 <text x="774" y="395" class="ys" font-size="26" fill="#2D2D2A">Office 7</text>
-<text x="950" y="395" class="bt" font-size="19" fill="#6b6a63">2 desks · £750, no VAT</text>
+<text x="950" y="395" class="bt" font-size="19" fill="#6b6a63">2 desks · £795, no VAT</text>
 <path d="M738,427 H756 V445 A18,18 0 0 1 738,463 H720 V445 A18,18 0 0 1 738,427 Z" fill="#7BB5B2"/>
 <text x="774" y="453" class="ys" font-size="26" fill="#2D2D2A">Office 8</text>
-<text x="950" y="453" class="bt" font-size="19" fill="#6b6a63">2 desks · £750, no VAT</text>
+<text x="950" y="453" class="bt" font-size="19" fill="#6b6a63">2 desks · £700, no VAT</text>
 <line x1="720" y1="541" x2="1340" y2="541" stroke="#2D2D2A" stroke-opacity=".2"/>
 <rect x="720" y="578" width="24" height="24" rx="3" fill="#7BB5B2" stroke="#2D2D2A" stroke-opacity=".25"/>
 <text x="758" y="596" class="bt" font-size="18" fill="#2D2D2A">Available</text>
